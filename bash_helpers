@@ -3,7 +3,9 @@ alias uprofile="source ~/.bash_profile"
 alias eprofile="nvim ~/.bash_profile"
 
 # Show directory listing with colors
-alias ls="ls -G"
+# alias ls="ls -G"
+# Requires `brew install coreutils`
+alias ls="/usr/local/bin/gls --color -lh --group-directories-first"
 
 # Path helpers
 alias cdp="cd ~/Public"
