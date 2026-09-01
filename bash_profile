@@ -45,4 +45,9 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion" # This loads nvm bash_completion
 
 PROMPT_COMMAND=before_prompt
+
 . "$HOME/.cargo/env"
+
+# Override OTHER_WRITABLE (ow=777, tw=1777)
+export LS_COLORS="${LS_COLORS}:ow=01;04;33:tw=01;04;33"
+
