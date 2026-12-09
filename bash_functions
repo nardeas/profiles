@@ -139,3 +139,8 @@ function ask_chatgpt1(){
              -H "Content-Type: application/json" \
              -d '{"model": "'"$MODEL"'", "input": "'"$PROMPT"'", "temperature": 0.7}' | jq -r '.output_text[0]'
 }
+
+# terminal: set tab title
+function title() {
+    echo -ne "\033]1;$*\007"
+}
