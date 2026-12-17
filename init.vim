@@ -1,6 +1,5 @@
 " Plugins will be downloaded under the specified directory.
 call plug#begin('~/.config/nvim/plugs')
-
 " Declare the list of plugins.
 Plug 'airblade/vim-gitgutter'
 Plug 'dyng/ctrlsf.vim'
@@ -11,7 +10,6 @@ Plug 'junegunn/fzf.vim'
 Plug 'neoclide/coc.nvim', {'branch': 'release'}
 Plug 'preservim/nerdtree'
 Plug 'David-Kunz/gen.nvim'
-
 " List ends here. Plugins become visible to Vim after this call.
 call plug#end()
 
@@ -20,7 +18,6 @@ language en_US
 
 " Define leader key
 let mapleader=","
-
 " Open new buffer and close previous
 noremap <Leader>n <C-w>n<C-w><C-p><C-w>q
 " Open new tab via
@@ -29,13 +26,10 @@ noremap <Leader>t :tabnew<CR>
 nnoremap <Leader>R :syntax sync fromstart<CR>
 " Highlight non-ascii characters
 nnoremap <Leader>E /[^\x00-\x7F]<CR>
-
 " Setup MarkdownPreview plugin
 noremap <Leader>m :MarkdownPreview<CR>
-
 " Setup fzf plugin
 noremap <Leader>p :Files<CR>
-
 " Setup Nerdtree plugin
 noremap <Leader>e :NERDTreeToggle<CR>
 let NERDTreeShowHidden=1
@@ -66,14 +60,17 @@ let g:ctrlsf_ackprg='rg'
 " Set gen plugin
 noremap <Leader>g :Gen<CR>
 noremap <Leader>G :Gen Generate<CR>
+
 " Set colorscheme
+set background=light
 set termguicolors
 " colorscheme typewriter-dark
 " colorscheme typewriter-light
-colorscheme substrata
+colorscheme envy
+highlight CursorLine cterm=NONE ctermbg=254 gui=NONE guibg=#EBEBEB
 
 " Set lightline colorscheme
-let g:lightline = {'colorscheme': 'wombat'}
+let g:lightline = {'colorscheme': 'ayu_light'}
 
 " Setup additional configuration.
 " Enable line numbering
